@@ -373,8 +373,10 @@ ISOTOPE_STEP_DA = 1.00335
 
 
 def isotope_corrected_mz_delta(psm: pd.DataFrame) -> pd.Series:
-    """Precursor (exp - calc) m/z, corrected for the isotope envelope step
-    selected by the search engine.
+
+    """
+    Precursor (exp - calc) m/z, corrected for the isotope envelope step.
+    This step is selected by the search engine.
 
     quantms-style mzTab files record the isotope step the search engine
     chose for each PSM in the optional column ``opt_global_isotope_error``

@@ -8,9 +8,13 @@ from pmultiqc.modules.common.common_utils import (
 
 
 class TestIsotopeCorrectedMzDelta:
-    """Verify that the precursor mass-delta is shifted by the isotope step
-    recorded per PSM in `opt_global_isotope_error`, matching how search
-    engines score M+1 / M+2 precursor picks."""
+
+    """
+    Verify that the precursor mass-delta is shifted by the isotope step.
+
+    This ensures the shift recorded per PSM in `opt_global_isotope_error` 
+    matches how search engines score M+1 / M+2 precursor picks.
+    """
 
     def test_no_correction_when_metadata_missing(self):
         psm = pd.DataFrame({
